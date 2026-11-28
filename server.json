@@ -3,8 +3,12 @@
   "name": "io.intripp/intripp",
   "title": "Intripp",
   "description": "Flight prices, fare drops and city guides for European city breaks. Free, no account.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://intripp.io/mcp",
+  "repository": {
+    "url": "https://github.com/Aero25x/Intripp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
